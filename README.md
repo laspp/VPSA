@@ -55,3 +55,4 @@
 - Teden 08:
   - predavanja:
     [posredovanje sporočil: programski vmesniki](predavanja/11-posredovanje-sporocil-2/posredovanje-sporocil-2.md)
+  - vaje: [posredovanje sporočil](vaje/07-posredovanje-sporocil/Posredovanje-sporocil.md)
