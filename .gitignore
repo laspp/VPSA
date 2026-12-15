@@ -30,7 +30,7 @@ go.work.sum
 # apptainer files and folders
 *.sif
 *.sb
-
+./vaje/10-klepetalnica/Resitve.md
 # Editor/IDE
 # .idea/
 # .vscode/

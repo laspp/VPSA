@@ -73,3 +73,4 @@
     [replikacija z voditeljem](predavanja/15-replikacija-2/replikacija-2.md),
     [soglasje, skladnost in replikacija brez sporov](predavanja/16-replikacija-3/replikacija-3.md),
     [razširjanje sporočil](predavanja/17-razsirjanje-sporocil/razsirjanje-sporocil.md)
+  - vaje: [domača naloga 8](vaje/10-klepetalnica/Klepetalnica.md), [primeri nalog za drugi kolokvij](vaje/10-klepetalnica/Primeri-nalog.md)
