@@ -41,7 +41,7 @@ func main() {
 Odjemalec na strežniku desetkrat zapored izvede polog v višini 10 enot. Strežnik in odjemalec komunicirata s pomočjo paketa `net/rpc`. Vsaka zahteva ima enolično oznako `id`. Odgovor se na poti do odjemalca lahko izgubi, kar simuliramo tako, da strežnik včasih odgovori z zamudo, daljšo od časovne omejitve odjemalca. Odjemalec za vsak poskus nastavi časovno omejitev 100 ms in zahtevo ponavlja, dokler ne dobi odgovora.
 
 - Dopolnite funkcijo `Deposit` na odjemalcu tako, da vrne napako klica `call.Error`, če odgovor strežnika prispe pravočasno, sicer pa napako konteksta `ctx.Err()`.
-- Končno stanje je pogosto večje od 100. Pojasnite, zakaj in popravite metodo `Deposit` na strežniku tako, da bo končno stanje pravilno. Simulacije zakasnitve odgovora pri tem ne smete odstraniti.
+- Končno stanje je pogosto večje od 100. Pojasnite, zakaj in popravite metodo `Deposit` na strežniku tako, da bo končno stanje pravilno. Simulacije zakasnitve odgovora pri tem ne smete odstraniti. Namig: dodati bo potrebno tudi novo podatkovno strukturo v strukturo `Bank`. 
 
 ```go
 package main
